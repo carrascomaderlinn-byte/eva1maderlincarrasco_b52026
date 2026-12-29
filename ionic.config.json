@@ -1,0 +1,7 @@
+{
+  "name": "figuras-nuevo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
